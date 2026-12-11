@@ -1,6 +1,6 @@
 ## Hi there, I'm Boris Šarić
 
-I'm a third-year undergraduate student at the Faculty of Organization and Informatics (FOI), University of Zagreb, with a strong interest in Frontend Development and UI/UX Design, dedicated to bridging the gap between complex backend logic and intuitive user experiences.
+I'm a student at the Faculty of Organization and Informatics (FOI), University of Zagreb, with a strong interest in Frontend Development and UI/UX Design, dedicated to bridging the gap between complex backend logic and intuitive user experiences.
 
 # 💫About Me :
 I am currently working on various projects to expand my expertise in C#/.NET, as well as my skills in HTML/CSS and JavaScript.
